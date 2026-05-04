@@ -1,0 +1,81 @@
+/* 花滑主题全局设置 */
+body { 
+    font-family: 'Pretendard', sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    background-color: #e8f3ff; 
+    color: #333333; 
+    line-height: 1.6; 
+}
+
+/* 导航栏：花滑蓝色风格 */
+nav { 
+    background: #165dff; 
+    padding: 15px; 
+    text-align: center; 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+}
+nav a { 
+    color: #e8f3ff; 
+    margin: 5px 15px; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+nav a:hover { 
+    color: #0f3460; 
+}
+
+/* 内容容器（白色卡片） */
+.container { 
+    width: 90%; 
+    max-width: 800px; 
+    margin: 2rem auto; 
+    padding: 2rem; 
+    background: white; 
+    border-radius: 10px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
+}
+
+h1, h2 { 
+    color: #0f3460; 
+    text-align: center; 
+}
+img { 
+    width: 100%; 
+    border-radius: 15px; 
+    margin-bottom: 20px; 
+}
+
+/* 正文段落：左对齐 + 首行空两格 */
+.container p {
+    text-align: left;
+    text-indent: 2em;
+}
+
+/* ✅ 页脚：无背景、纯文字居中，清爽不突兀 */
+footer { 
+    text-align: center;
+    padding: 1rem;
+}
+footer p {
+    text-align: center !important;
+    text-indent: 0 !important;
+    margin: 0;
+    font-size: 0.8rem; 
+    color: #666666; 
+}
+
+/* 顶部蓝色标题栏 */
+.title-box{
+    background:#0056b3;
+    color:white;
+    text-align:center;
+    padding: 8px 0;
+    border-radius: 10px 10px 0 0;
+    margin: -2rem -2rem 2rem -2rem;
+}
